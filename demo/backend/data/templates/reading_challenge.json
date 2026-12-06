@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "design_system_version": "1.0",
+  "event_type": "reading_challenge",
+  "theme": "warm",
+  "period": null,
+  "sections": [
+    {
+      "id": "hero",
+      "component": "EventHero",
+      "props": {
+        "eyebrow": "독서 챌린지",
+        "title": "함께 읽는 즐거움",
+        "subtitle": "작은 습관이 모여 큰 변화를 만들어요",
+        "show_period": false
+      }
+    },
+    {
+      "id": "books-header",
+      "component": "SectionHeader",
+      "props": {
+        "title": "함께 읽어볼 책",
+        "description": "챌린지와 잘 어울리는 책을 골랐어요"
+      }
+    },
+    {
+      "id": "books",
+      "component": "BookGrid",
+      "props": {
+        "book_ids": [
+          "book_001"
+        ],
+        "columns": 2,
+        "show_author": true
+      }
+    },
+    {
+      "id": "steps",
+      "component": "HowToSteps",
+      "props": {
+        "steps": [
+          {
+            "title": "챌린지에 참여해요",
+            "description": "아래 버튼으로 간단히 신청해요"
+          },
+          {
+            "title": "매일 조금씩 읽어요",
+            "description": "내 속도에 맞게 꾸준히 읽어요"
+          },
+          {
+            "title": "읽은 기록을 남겨요",
+            "description": "오늘 읽은 책을 기록해요"
+          }
+        ]
+      }
+    },
+    {
+      "id": "benefit",
+      "component": "BenefitCard",
+      "props": {
+        "badge": "혜택",
+        "headline": "이벤트 혜택",
+        "description": "참여하면 받을 수 있어요"
+      }
+    },
+    {
+      "id": "notice",
+      "component": "NoticeList",
+      "props": {
+        "items": [
+          "이벤트 내용은 사정에 따라 변경될 수 있어요"
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "component": "PrimaryCTA",
+      "props": {
+        "label": "참여하기",
+        "action": "join_event"
+      }
+    }
+  ]
+}

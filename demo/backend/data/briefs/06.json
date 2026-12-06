@@ -1,0 +1,33 @@
+{
+  "id": "06",
+  "text": "날이 추워지는 계절에 마음을 쉬게 해주는 힐링 도서 4권을 큐레이션하고 싶어요. 마음이 지친 회원이 대상이고, 도서 목록으로 이동하는 버튼이 필요해요. 따뜻한 분위기로 만들어주세요.",
+  "confirmed": {
+    "event_type": "book_curation",
+    "title_hint": "겨울에 읽는 힐링 도서",
+    "audience": "마음이 지친 회원",
+    "tone": "따뜻한",
+    "theme": "warm",
+    "period_start": null,
+    "period_end": null,
+    "book_ids": [
+      "book_004",
+      "book_003",
+      "book_014",
+      "book_020"
+    ],
+    "benefit": null,
+    "conditions": [],
+    "cta_action": "open_book_list"
+  },
+  "expect": {
+    "event_type": "book_curation",
+    "theme": "warm",
+    "book_count": 4,
+    "required_components": [
+      "EventHero",
+      "BookGrid",
+      "PrimaryCTA"
+    ],
+    "cta_action": "open_book_list"
+  }
+}

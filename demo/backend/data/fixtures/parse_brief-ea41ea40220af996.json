@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"event_type\": \"reading_challenge\",\n  \"title_hint\": \"하루 10분 독서 챌린지\",\n  \"audience\": \"독서 습관을 만들고 싶은 회원\",\n  \"tone\": \"따뜻하고 밝은 분위기\",\n  \"theme\": \"warm\",\n  \"period_start\": null,\n  \"period_end\": null,\n  \"requested_book_count\": 3,\n  \"book_keywords\": [\"새해\", \"독서\", \"습관\"],\n  \"benefit\": null,\n  \"conditions\": [\"하루 10분 독서\"],\n  \"cta_action\": \"join_event\",\n  \"questions\": [\"챌린지는 몇 년 1월에 진행하나요?\"]\n}",
+  "input_tokens": 825,
+  "output_tokens": 165,
+  "latency_ms": 5342,
+  "model": "gpt-6.2-astra"
+}

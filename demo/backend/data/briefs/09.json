@@ -1,0 +1,35 @@
+{
+  "id": "09",
+  "text": "여름휴가를 준비하는 회원을 위해 휴식하기 좋은 책 5권을 모은 큐레이션을 만들고 싶어요. 큐레이션 도서는 첫 장을 미리 볼 수 있게 해주고, 도서 목록으로 이동하는 버튼이 필요해요. 차분하고 여유로운 분위기로 해주세요.",
+  "confirmed": {
+    "event_type": "book_curation",
+    "title_hint": "여름 휴식 도서 큐레이션",
+    "audience": "여름휴가를 준비하는 회원",
+    "tone": "차분하고 여유로운",
+    "theme": "calm",
+    "period_start": null,
+    "period_end": null,
+    "book_ids": [
+      "book_017",
+      "book_013",
+      "book_010",
+      "book_020",
+      "book_003"
+    ],
+    "benefit": "큐레이션 도서 첫 장 미리보기 제공",
+    "conditions": [],
+    "cta_action": "open_book_list"
+  },
+  "expect": {
+    "event_type": "book_curation",
+    "theme": "calm",
+    "book_count": 5,
+    "required_components": [
+      "EventHero",
+      "BookGrid",
+      "BenefitCard",
+      "PrimaryCTA"
+    ],
+    "cta_action": "open_book_list"
+  }
+}

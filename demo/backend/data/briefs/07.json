@@ -1,0 +1,34 @@
+{
+  "id": "07",
+  "text": "6월 14일부터 27일까지 교양을 넓히고 싶은 회원을 위한 독서 챌린지를 열려고 해요. 참여자 전원에게 디지털 독서 카드를 드리고, 인문과 과학 도서 3권을 소개해요. 참여 버튼이 필요하고 활기차고 대담한 분위기였으면 해요.",
+  "confirmed": {
+    "event_type": "reading_challenge",
+    "title_hint": "교양 한 걸음 독서 챌린지",
+    "audience": "교양을 넓히고 싶은 회원",
+    "tone": "활기찬",
+    "theme": "bold",
+    "period_start": "2027-06-14",
+    "period_end": "2027-06-27",
+    "book_ids": [
+      "book_011",
+      "book_012",
+      "book_018"
+    ],
+    "benefit": "참여자 전원 디지털 독서 카드 증정",
+    "conditions": [],
+    "cta_action": "join_event"
+  },
+  "expect": {
+    "event_type": "reading_challenge",
+    "theme": "bold",
+    "book_count": 3,
+    "required_components": [
+      "EventHero",
+      "HowToSteps",
+      "BookGrid",
+      "BenefitCard",
+      "PrimaryCTA"
+    ],
+    "cta_action": "join_event"
+  }
+}

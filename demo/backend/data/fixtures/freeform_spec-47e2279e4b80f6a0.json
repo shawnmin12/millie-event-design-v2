@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"schema_version\": \"1.0\",\n  \"design_system_version\": \"1.0\",\n  \"event_type\": \"book_curation\",\n  \"theme\": \"warm\",\n  \"period\": null,\n  \"sections\": [\n    {\n      \"id\": \"hero\",\n      \"component\": \"EventHero\",\n      \"props\": {\n        \"eyebrow\": \"겨울 도서 큐레이션\",\n        \"title\": \"지친 마음을 위한 겨울 책장\",\n        \"subtitle\": \"잠시 쉬어 가고 싶은 날, 네 권 중 마음이 가는 책을 펼쳐 보세요.\",\n        \"show_period\": false\n      }\n    },\n    {\n      \"id\": \"books\",\n      \"component\": \"BookGrid\",\n      \"props\": {\n        \"book_ids\": [\"book_004\", \"book_003\", \"book_014\", \"book_020\"],\n        \"columns\": 2,\n        \"show_author\": true\n      }\n    },\n    {\n      \"id\": \"cta\",\n      \"component\": \"PrimaryCTA\",\n      \"props\": {\n        \"label\": \"겨울 책장 열기\",\n        \"action\": \"open_book_list\"\n      }\n    }\n  ]\n}",
+  "input_tokens": 347,
+  "output_tokens": 261,
+  "latency_ms": 5117,
+  "model": "gpt-6.2-astra"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "04",
+  "text": "2월 8일부터 21일까지 2주 동안 직장인을 위한 퇴근 후 독서 챌린지를 하려고 해요. 완주하면 독서 배지를 드리고, 참여 조건은 하루 한 장 이상 읽고 기록을 남기는 것, 중간에 쉬어도 다시 이어갈 수 있다는 점이에요. 추천 도서는 3권, 분위기는 차분하게 해주세요.",
+  "confirmed": {
+    "event_type": "reading_challenge",
+    "title_hint": "퇴근 후 2주 독서 챌린지",
+    "audience": "퇴근 후 독서 시간을 갖고 싶은 직장인",
+    "tone": "차분한",
+    "theme": "calm",
+    "period_start": "2027-02-08",
+    "period_end": "2027-02-21",
+    "book_ids": [
+      "book_005",
+      "book_006",
+      "book_007"
+    ],
+    "benefit": "완주 시 독서 배지 증정",
+    "conditions": [
+      "하루 한 장 이상 읽고 기록을 남겨주세요",
+      "중간에 쉬어도 다시 이어갈 수 있어요"
+    ],
+    "cta_action": "join_event"
+  },
+  "expect": {
+    "event_type": "reading_challenge",
+    "theme": "calm",
+    "book_count": 3,
+    "required_components": [
+      "EventHero",
+      "HowToSteps",
+      "BookGrid",
+      "BenefitCard",
+      "NoticeList",
+      "PrimaryCTA"
+    ],
+    "cta_action": "join_event"
+  }
+}

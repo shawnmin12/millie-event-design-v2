@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"schema_version\": \"1.0\",\n  \"design_system_version\": \"1.0\",\n  \"event_type\": \"reading_challenge\",\n  \"theme\": \"warm\",\n  \"period\": {\n    \"start\": \"2027-01-01\",\n    \"end\": \"2027-01-31\"\n  },\n  \"sections\": [\n    {\n      \"id\": \"hero\",\n      \"component\": \"EventHero\",\n      \"props\": {\n        \"eyebrow\": \"2027년 1월\",\n        \"title\": \"새해 하루 10분 독서 챌린지\",\n        \"subtitle\": \"하루 10분, 책과 함께 새해 독서 습관을 만들어요.\",\n        \"show_period\": true\n      }\n    },\n    {\n      \"id\": \"books_header\",\n      \"component\": \"SectionHeader\",\n      \"props\": {\n        \"title\": \"챌린지 도서\",\n        \"description\": \"오늘 펼치고 싶은 책을 골라 보세요.\"\n      }\n    },\n    {\n      \"id\": \"books\",\n      \"component\": \"BookGrid\",\n      \"props\": {\n        \"book_ids\": [\"book_001\", \"book_002\", \"book_005\"],\n        \"columns\": 3,\n        \"show_author\": true\n      }\n    },\n    {\n      \"id\": \"join\",\n      \"component\": \"PrimaryCTA\",\n      \"props\": {\n        \"label\": \"챌린지 참여하기\",\n        \"action\": \"join_event\"\n      }\n    }\n  ]\n}",
+  "input_tokens": 360,
+  "output_tokens": 334,
+  "latency_ms": 6052,
+  "model": "gpt-6.2-astra"
+}

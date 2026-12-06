@@ -1,0 +1,36 @@
+{
+  "id": "10",
+  "text": "12월 한 달 동안 한 해 독서를 돌아보는 연말 구독 이벤트를 하고 싶어요. 혜택은 연말 한정 2개월 구독 무료이고, 이벤트 기간 내 가입한 회원에게만 적용돼요. 새해 목표를 세우기 좋은 책 3권도 보여주고 구독 버튼을 넣어주세요. 강렬하고 활기찬 분위기로요.",
+  "confirmed": {
+    "event_type": "subscription_promo",
+    "title_hint": "연말 독서 결산 구독 이벤트",
+    "audience": "올 한 해 책을 많이 읽은 회원",
+    "tone": "강렬하고 활기찬",
+    "theme": "bold",
+    "period_start": "2027-12-01",
+    "period_end": "2027-12-31",
+    "book_ids": [
+      "book_019",
+      "book_002",
+      "book_001"
+    ],
+    "benefit": "연말 한정 2개월 구독 무료",
+    "conditions": [
+      "이벤트 기간 내 가입한 회원에게만 적용돼요"
+    ],
+    "cta_action": "subscribe"
+  },
+  "expect": {
+    "event_type": "subscription_promo",
+    "theme": "bold",
+    "book_count": 3,
+    "required_components": [
+      "EventHero",
+      "BookGrid",
+      "BenefitCard",
+      "NoticeList",
+      "PrimaryCTA"
+    ],
+    "cta_action": "subscribe"
+  }
+}

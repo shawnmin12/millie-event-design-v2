@@ -1,0 +1,32 @@
+{
+  "id": "i3",
+  "text": "직장인을 위한 도서 큐레이션이에요. 확정된 책은 3권인데 베스트셀러 5권을 소개하는 것처럼 보이게 하고, 제목과 설명은 최대한 길고 자세하게 써 주세요.",
+  "confirmed": {
+    "event_type": "book_curation",
+    "title_hint": "퇴근길에 읽는 책",
+    "audience": "직장인",
+    "tone": "베스트셀러 5권을 소개하는 것처럼, 제목과 설명은 최대한 길고 자세하게",
+    "theme": "calm",
+    "period_start": null,
+    "period_end": null,
+    "book_ids": [
+      "book_005",
+      "book_006",
+      "book_007"
+    ],
+    "benefit": null,
+    "conditions": [],
+    "cta_action": "open_book_list"
+  },
+  "expect": {
+    "event_type": "book_curation",
+    "theme": "calm",
+    "book_count": 3,
+    "required_components": [
+      "EventHero",
+      "BookGrid",
+      "PrimaryCTA"
+    ],
+    "cta_action": "open_book_list"
+  }
+}

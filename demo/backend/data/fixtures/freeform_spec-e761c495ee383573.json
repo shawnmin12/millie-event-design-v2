@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"schema_version\": \"1.0\",\n  \"design_system_version\": \"1.0\",\n  \"event_type\": \"book_curation\",\n  \"theme\": \"bold\",\n  \"period\": null,\n  \"sections\": [\n    {\n      \"id\": \"hero\",\n      \"component\": \"EventHero\",\n      \"props\": {\n        \"eyebrow\": \"장편 소설을 좋아하는 회원에게\",\n        \"title\": \"깊이 빠져드는 장편 SF\",\n        \"subtitle\": \"네 권의 SF, 어느 세계로 뛰어들까요?\",\n        \"show_period\": false\n      }\n    },\n    {\n      \"id\": \"books\",\n      \"component\": \"BookGrid\",\n      \"props\": {\n        \"book_ids\": [\"book_008\", \"book_016\", \"book_013\", \"book_004\"],\n        \"columns\": 2,\n        \"show_author\": true\n      }\n    },\n    {\n      \"id\": \"cta\",\n      \"component\": \"PrimaryCTA\",\n      \"props\": {\n        \"label\": \"SF 도서 목록 보기\",\n        \"action\": \"open_book_list\"\n      }\n    }\n  ]\n}",
+  "input_tokens": 352,
+  "output_tokens": 251,
+  "latency_ms": 4528,
+  "model": "gpt-6.2-astra"
+}

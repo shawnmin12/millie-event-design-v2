@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 12px/1.5 Inter, sans-serif; margin: 0; padding: 12px; color: #1E2026; }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  label { display: block; margin: 10px 0 4px; font-weight: 600; }
+  input, textarea { width: 100%; box-sizing: border-box; font: 11px/1.4 ui-monospace, monospace; padding: 6px; border: 1px solid #E3E0D8; border-radius: 6px; }
+  textarea { height: 120px; resize: vertical; }
+  .row { display: flex; gap: 6px; }
+  .row input { flex: 1; }
+  button { font: 600 12px Inter, sans-serif; padding: 7px 10px; border: 1px solid #1E2026; border-radius: 6px; background: #fff; cursor: pointer; }
+  button.primary { background: #1E2026; color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+  .actions { display: flex; gap: 6px; margin-top: 12px; }
+  #status { margin-top: 12px; padding: 8px; border-radius: 6px; background: #F5F3EE; white-space: pre-wrap; word-break: break-all; }
+  #status.error { background: #FBE4DF; color: #C93F27; }
+  #status.warn { background: #FFF3D6; }
+  #status.ok { background: #DCEAE4; }
+</style>
+</head>
+<body>
+<h1>이벤트 페이지 빌더</h1>
+
+<label for="specId">Spec ID</label>
+<div class="row">
+  <input id="specId" placeholder="예: spec_ab12cd">
+  <button id="load">불러오기</button>
+</div>
+
+<label for="record">SpecRecord JSON (직접 붙여넣기 가능)</label>
+<textarea id="record" spellcheck="false"></textarea>
+
+<label for="books">도서 JSON (비우면 도서 ID로 표시)</label>
+<textarea id="books" spellcheck="false"></textarea>
+
+<div class="actions">
+  <button id="build" class="primary">디자인 생성</button>
+  <button id="reapply">선택 섹션만 다시 적용</button>
+  <button id="close">닫기</button>
+</div>
+<div id="status">대기 중</div>
+
+<script>
+  const API = "http://localhost:8000/api";
+  const $ = (id) => document.getElementById(id);
+
+  function setStatus(level, text) {
+    const el = $("status");
+    el.className = level;
+    el.textContent = text;
+  }
+
+  async function getJson(url) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(url + " 응답 " + res.status);
+    return res.json();
+  }
+
+  $("load").onclick = async () => {
+    const id = $("specId").value.trim();
+    if (!id) return setStatus("error", "Spec ID를 입력하세요.");
+    setStatus("", "불러오는 중...");
+    try {
+      const record = await getJson(API + "/specs/" + encodeURIComponent(id));
+      $("record").value = JSON.stringify(record, null, 2);
+    } catch (e) {
+      return setStatus("error", "Spec을 불러오지 못했습니다: " + e.message);
+    }
+    try {
+      $("books").value = JSON.stringify(await getJson(API + "/books"), null, 2);
+      setStatus("ok", "불러왔습니다. 이제 디자인 생성을 누르세요.");
+    } catch (e) {
+      setStatus("warn", "Spec은 불러왔지만 도서 목록은 실패했습니다(도서 ID로 표시됩니다): " + e.message);
+    }
+  };
+
+  function send(type) {
+    const record = $("record").value.trim();
+    if (!record) return setStatus("error", "SpecRecord JSON이 비어 있습니다.");
+    setStatus("", "처리 중...");
+    parent.postMessage({ pluginMessage: { type, record, books: $("books").value } }, "*");
+  }
+
+  $("build").onclick = () => send("build");
+  $("reapply").onclick = () => send("reapply");
+  $("close").onclick = () => parent.postMessage({ pluginMessage: { type: "close" } }, "*");
+
+  onmessage = (event) => {
+    const msg = event.data.pluginMessage;
+    if (msg && msg.type === "status") setStatus(msg.level, msg.text);
+  };
+</script>
+</body>
+</html>

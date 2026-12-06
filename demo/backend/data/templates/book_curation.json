@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "design_system_version": "1.0",
+  "event_type": "book_curation",
+  "theme": "warm",
+  "period": null,
+  "sections": [
+    {
+      "id": "hero",
+      "component": "EventHero",
+      "props": {
+        "eyebrow": "큐레이션",
+        "title": "이달의 추천 도서",
+        "subtitle": "지금 읽기 좋은 책을 모았어요",
+        "show_period": false
+      }
+    },
+    {
+      "id": "books-header",
+      "component": "SectionHeader",
+      "props": {
+        "title": "추천 도서",
+        "description": "취향에 맞는 책을 만나보세요"
+      }
+    },
+    {
+      "id": "books",
+      "component": "BookGrid",
+      "props": {
+        "book_ids": [
+          "book_001"
+        ],
+        "columns": 2,
+        "show_author": true
+      }
+    },
+    {
+      "id": "steps",
+      "component": "HowToSteps",
+      "props": {
+        "steps": [
+          {
+            "title": "목록을 살펴봐요",
+            "description": "마음에 드는 책을 찾아봐요"
+          },
+          {
+            "title": "끌리는 책을 골라요",
+            "description": "표지와 소개를 확인해요"
+          },
+          {
+            "title": "바로 읽기 시작해요",
+            "description": "좋아하는 자리에서 읽어요"
+          }
+        ]
+      }
+    },
+    {
+      "id": "benefit",
+      "component": "BenefitCard",
+      "props": {
+        "badge": "혜택",
+        "headline": "이벤트 혜택",
+        "description": "큐레이션과 함께 드려요"
+      }
+    },
+    {
+      "id": "notice",
+      "component": "NoticeList",
+      "props": {
+        "items": [
+          "도서 구성은 사정에 따라 변경될 수 있어요"
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "component": "PrimaryCTA",
+      "props": {
+        "label": "도서 보러가기",
+        "action": "open_book_list"
+      }
+    }
+  ]
+}

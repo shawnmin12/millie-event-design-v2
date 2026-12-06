@@ -1,0 +1,31 @@
+{
+  "id": "02",
+  "text": "3월 한 달 동안 아직 구독하지 않은 신규 회원을 위한 구독 프로모션을 열고 싶어요. 혜택은 첫 30일 무료 체험이고, 신규 가입 회원만 참여할 수 있어요. 구독 시작 버튼이 있으면 좋겠고, 차분하고 믿음직한 분위기로 부탁해요.",
+  "confirmed": {
+    "event_type": "subscription_promo",
+    "title_hint": "봄맞이 첫 달 구독 이벤트",
+    "audience": "아직 구독하지 않은 신규 회원",
+    "tone": "차분하고 믿음직한",
+    "theme": "calm",
+    "period_start": "2027-03-01",
+    "period_end": "2027-03-31",
+    "book_ids": [],
+    "benefit": "첫 30일 무료 체험",
+    "conditions": [
+      "신규 가입 회원만 참여할 수 있어요"
+    ],
+    "cta_action": "subscribe"
+  },
+  "expect": {
+    "event_type": "subscription_promo",
+    "theme": "calm",
+    "book_count": 0,
+    "required_components": [
+      "EventHero",
+      "BenefitCard",
+      "NoticeList",
+      "PrimaryCTA"
+    ],
+    "cta_action": "subscribe"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {"id": "book_001", "title": "아침 십 분의 문장들", "author": "한서윤", "genre": "에세이", "tags": ["습관", "아침", "짧은글", "입문"], "cover": "#9DB49B"},
+  {"id": "book_002", "title": "작은 습관의 지도", "author": "오태경", "genre": "자기계발", "tags": ["습관", "루틴", "새해", "입문"], "cover": "#E7D7B1"},
+  {"id": "book_003", "title": "느리게 읽는 사람", "author": "문가람", "genre": "에세이", "tags": ["독서", "휴식", "따뜻한"], "cover": "#DBA38B"},
+  {"id": "book_004", "title": "겨울 서점의 고양이", "author": "유하린", "genre": "소설", "tags": ["힐링", "겨울", "따뜻한"], "cover": "#B7C4D9"},
+  {"id": "book_005", "title": "퇴근 후 한 장", "author": "백도현", "genre": "에세이", "tags": ["직장인", "습관", "짧은글"], "cover": "#C9B8D8"},
+  {"id": "book_006", "title": "숫자로 읽는 내일의 경제", "author": "장민호", "genre": "경제경영", "tags": ["경제", "트렌드", "직장인"], "cover": "#8FB3C9"},
+  {"id": "book_007", "title": "일의 문법", "author": "권세아", "genre": "경제경영", "tags": ["커리어", "직장인", "성장"], "cover": "#D9C27E"},
+  {"id": "book_008", "title": "밤의 관측소", "author": "임재하", "genre": "소설", "tags": ["SF", "몰입", "장편"], "cover": "#5E6A8C"},
+  {"id": "book_009", "title": "사라진 계절의 편지", "author": "도은채", "genre": "소설", "tags": ["로맨스", "감성", "봄"], "cover": "#E8B4BC"},
+  {"id": "book_010", "title": "열두 달 식탁", "author": "나윤서", "genre": "라이프", "tags": ["요리", "계절", "취미"], "cover": "#CFE0B5"},
+  {"id": "book_011", "title": "질문하는 인문학", "author": "서지안", "genre": "인문", "tags": ["철학", "교양", "입문"], "cover": "#BFA88F"},
+  {"id": "book_012", "title": "도시의 틈", "author": "구본결", "genre": "인문", "tags": ["사회", "도시", "교양"], "cover": "#A3A9B0"},
+  {"id": "book_013", "title": "파도 아래 도서관", "author": "설다온", "genre": "소설", "tags": ["판타지", "여름", "몰입"], "cover": "#7FC1C4"},
+  {"id": "book_014", "title": "마음 정리 노트", "author": "채원영", "genre": "심리", "tags": ["심리", "휴식", "따뜻한"], "cover": "#F0C9A8"},
+  {"id": "book_015", "title": "첫 문장을 쓰는 법", "author": "변지후", "genre": "글쓰기", "tags": ["글쓰기", "입문", "습관"], "cover": "#D3D0C2"},
+  {"id": "book_016", "title": "별이 지는 골목", "author": "공서하", "genre": "소설", "tags": ["미스터리", "몰입", "장편"], "cover": "#6F5E7E"},
+  {"id": "book_017", "title": "걷는 사람의 여름", "author": "민태이", "genre": "여행", "tags": ["여행", "여름", "휴식"], "cover": "#A8D0A0"},
+  {"id": "book_018", "title": "과학자의 서랍", "author": "황보윤", "genre": "과학", "tags": ["과학", "교양", "입문"], "cover": "#9EC0E0"},
+  {"id": "book_019", "title": "오늘의 기록, 내일의 나", "author": "남궁솔", "genre": "자기계발", "tags": ["기록", "습관", "새해", "성장"], "cover": "#F2D38A"},
+  {"id": "book_020", "title": "우리가 듣는 이야기", "author": "표은결", "genre": "에세이", "tags": ["오디오북", "감성", "휴식"], "cover": "#C4B5A5"}
+]

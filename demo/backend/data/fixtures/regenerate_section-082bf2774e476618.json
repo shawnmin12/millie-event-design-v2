@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"section\": {\n    \"id\": \"hero\",\n    \"component\": \"EventHero\",\n    \"props\": {\n      \"eyebrow\": \"새해 독서 습관\",\n      \"title\": \"하루 10분 읽어요\",\n      \"subtitle\": \"하루 10분, 책을 펼치는 습관을 함께 만들어요.\",\n      \"show_period\": true\n    }\n  }\n}",
+  "input_tokens": 3354,
+  "output_tokens": 98,
+  "latency_ms": 5018,
+  "model": "gpt-6.2-astra"
+}

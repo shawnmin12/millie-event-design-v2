@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"schema_version\": \"1.0\",\n  \"design_system_version\": \"1.0\",\n  \"event_type\": \"subscription_promo\",\n  \"theme\": \"calm\",\n  \"period\": {\n    \"start\": \"2027-03-01\",\n    \"end\": \"2027-03-31\"\n  },\n  \"sections\": [\n    {\n      \"id\": \"hero\",\n      \"component\": \"EventHero\",\n      \"props\": {\n        \"eyebrow\": \"신규 회원 구독 혜택\",\n        \"title\": \"봄맞이 첫 달 구독 이벤트\",\n        \"subtitle\": \"첫 30일은 무료로 구독을 체험해 보세요.\",\n        \"show_period\": true\n      }\n    },\n    {\n      \"id\": \"eligibility\",\n      \"component\": \"NoticeList\",\n      \"props\": {\n        \"items\": [\n          \"아직 구독하지 않은 신규 가입 회원만 참여할 수 있어요.\"\n        ]\n      }\n    },\n    {\n      \"id\": \"subscribe\",\n      \"component\": \"PrimaryCTA\",\n      \"props\": {\n        \"label\": \"30일 무료 체험 시작하기\",\n        \"action\": \"subscribe\"\n      }\n    }\n  ]\n}",
+  "input_tokens": 359,
+  "output_tokens": 266,
+  "latency_ms": 4960,
+  "model": "gpt-6.2-astra"
+}

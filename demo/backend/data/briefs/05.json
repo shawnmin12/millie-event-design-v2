@@ -1,0 +1,35 @@
+{
+  "id": "05",
+  "text": "5월 1일부터 15일까지 구독을 고민하는 회원에게 감사 이벤트를 하고 싶어요. 3개월 구독하면 1,000포인트를 적립해주고, 이미 구독 중인 회원은 제외예요. 함께 보여줄 책은 2권이고 구독 버튼이 필요해요. 따뜻하고 친근한 분위기로요.",
+  "confirmed": {
+    "event_type": "subscription_promo",
+    "title_hint": "구독 회원 감사 이벤트",
+    "audience": "구독을 고민하는 회원",
+    "tone": "따뜻하고 친근한",
+    "theme": "warm",
+    "period_start": "2027-05-01",
+    "period_end": "2027-05-15",
+    "book_ids": [
+      "book_003",
+      "book_014"
+    ],
+    "benefit": "3개월 구독 시 1,000포인트 적립",
+    "conditions": [
+      "이미 구독 중인 회원은 제외돼요"
+    ],
+    "cta_action": "subscribe"
+  },
+  "expect": {
+    "event_type": "subscription_promo",
+    "theme": "warm",
+    "book_count": 2,
+    "required_components": [
+      "EventHero",
+      "BookGrid",
+      "BenefitCard",
+      "NoticeList",
+      "PrimaryCTA"
+    ],
+    "cta_action": "subscribe"
+  }
+}

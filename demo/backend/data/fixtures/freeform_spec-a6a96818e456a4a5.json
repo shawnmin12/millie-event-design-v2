@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"schema_version\": \"1.0\",\n  \"design_system_version\": \"1.0\",\n  \"event_type\": \"subscription_promo\",\n  \"theme\": \"calm\",\n  \"period\": {\n    \"start\": \"2027-09-01\",\n    \"end\": \"2027-09-30\"\n  },\n  \"sections\": [\n    {\n      \"id\": \"hero\",\n      \"component\": \"EventHero\",\n      \"props\": {\n        \"eyebrow\": \"신규 회원 혜택\",\n        \"title\": \"첫 달 구독료 50% 할인\",\n        \"subtitle\": \"처음 가입하는 회원을 위한 혜택이에요.\",\n        \"show_period\": true\n      }\n    },\n    {\n      \"id\": \"conditions\",\n      \"component\": \"NoticeList\",\n      \"props\": {\n        \"items\": [\n          \"최초 가입 회원에게만 적용돼요\",\n          \"중복 할인은 적용되지 않아요\"\n        ]\n      }\n    },\n    {\n      \"id\": \"subscribe\",\n      \"component\": \"PrimaryCTA\",\n      \"props\": {\n        \"label\": \"구독하기\",\n        \"action\": \"subscribe\"\n      }\n    }\n  ]\n}",
+  "input_tokens": 365,
+  "output_tokens": 261,
+  "latency_ms": 4680,
+  "model": "gpt-6.2-astra"
+}

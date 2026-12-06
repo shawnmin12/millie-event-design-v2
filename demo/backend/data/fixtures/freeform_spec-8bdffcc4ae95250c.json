@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"schema_version\": \"1.0\",\n  \"design_system_version\": \"1.0\",\n  \"event_type\": \"reading_challenge\",\n  \"theme\": \"bold\",\n  \"period\": {\n    \"start\": \"2027-06-14\",\n    \"end\": \"2027-06-27\"\n  },\n  \"sections\": [\n    {\n      \"id\": \"hero\",\n      \"component\": \"EventHero\",\n      \"props\": {\n        \"eyebrow\": \"회원 독서 챌린지\",\n        \"title\": \"교양 한 걸음 독서 챌린지\",\n        \"subtitle\": \"책을 펼치고 교양을 넓혀 봐요!\",\n        \"show_period\": true\n      }\n    },\n    {\n      \"id\": \"books_header\",\n      \"component\": \"SectionHeader\",\n      \"props\": {\n        \"title\": \"챌린지 도서\",\n        \"description\": \"세 권 중 어떤 책이 눈길을 끄나요?\"\n      }\n    },\n    {\n      \"id\": \"books\",\n      \"component\": \"BookGrid\",\n      \"props\": {\n        \"book_ids\": [\"book_011\", \"book_012\", \"book_018\"],\n        \"columns\": 3,\n        \"show_author\": true\n      }\n    },\n    {\n      \"id\": \"benefit\",\n      \"component\": \"BenefitCard\",\n      \"props\": {\n        \"badge\": \"참여 혜택\",\n        \"headline\": \"디지털 독서 카드\",\n        \"description\": \"참여한 회원 모두에게 드려요.\"\n      }\n    },\n    {\n      \"id\": \"join\",\n      \"component\": \"PrimaryCTA\",\n      \"props\": {\n        \"label\": \"챌린지 참여하기\",\n        \"action\": \"join_event\"\n      }\n    }\n  ]\n}",
+  "input_tokens": 368,
+  "output_tokens": 394,
+  "latency_ms": 6430,
+  "model": "gpt-6.2-astra"
+}

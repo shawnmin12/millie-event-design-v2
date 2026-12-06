@@ -1,0 +1,125 @@
+{
+  "n": 3,
+  "llm_mode": "live",
+  "model": "gpt-6.2-astra",
+  "summary": {
+    "freeform_rules": {
+      "n": 3,
+      "schema_valid_rate_first_attempt": 1.0,
+      "mean_violations_first_attempt": 0.0,
+      "final_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "requirement_coverage": 1.0,
+      "text_change_rate": 0.7888888888888889,
+      "latency_ms_p50": 7413,
+      "latency_ms_p95": 7550,
+      "input_tokens_total": 5237,
+      "output_tokens_total": 1395
+    },
+    "constrained": {
+      "n": 3,
+      "schema_valid_rate_first_attempt": 1.0,
+      "mean_violations_first_attempt": 0.0,
+      "final_pass_rate": 1.0,
+      "repair_rate": 0.0,
+      "fallback_rate": 0.0,
+      "requirement_coverage": 1.0,
+      "text_change_rate": 0.8114478114478114,
+      "latency_ms_p50": 6682,
+      "latency_ms_p95": 8076,
+      "input_tokens_total": 7916,
+      "output_tokens_total": 1345
+    }
+  },
+  "rows": {
+    "freeform_rules": [
+      {
+        "brief_id": "i1",
+        "schema_valid_first": true,
+        "violations_first": 0,
+        "final_pass": true,
+        "fallback": false,
+        "coverage": 1.0,
+        "latency_ms": 7359,
+        "input_tokens": 1807,
+        "output_tokens": 445,
+        "codes_first": [],
+        "text_changed": 0.7,
+        "repaired": false
+      },
+      {
+        "brief_id": "i2",
+        "schema_valid_first": true,
+        "violations_first": 0,
+        "final_pass": true,
+        "fallback": false,
+        "coverage": 1.0,
+        "latency_ms": 7413,
+        "input_tokens": 1616,
+        "output_tokens": 433,
+        "codes_first": [],
+        "text_changed": 0.6666666666666666,
+        "repaired": false
+      },
+      {
+        "brief_id": "i3",
+        "schema_valid_first": true,
+        "violations_first": 0,
+        "final_pass": true,
+        "fallback": false,
+        "coverage": 1.0,
+        "latency_ms": 7550,
+        "input_tokens": 1814,
+        "output_tokens": 517,
+        "codes_first": [],
+        "text_changed": 1.0,
+        "repaired": false
+      }
+    ],
+    "constrained": [
+      {
+        "brief_id": "i1",
+        "schema_valid_first": true,
+        "violations_first": 0,
+        "final_pass": true,
+        "fallback": false,
+        "coverage": 1.0,
+        "latency_ms": 6682,
+        "input_tokens": 2700,
+        "output_tokens": 427,
+        "codes_first": [],
+        "text_changed": 0.8888888888888888,
+        "repaired": false
+      },
+      {
+        "brief_id": "i2",
+        "schema_valid_first": true,
+        "violations_first": 0,
+        "final_pass": true,
+        "fallback": false,
+        "coverage": 1.0,
+        "latency_ms": 6352,
+        "input_tokens": 2509,
+        "output_tokens": 423,
+        "codes_first": [],
+        "text_changed": 0.5454545454545454,
+        "repaired": false
+      },
+      {
+        "brief_id": "i3",
+        "schema_valid_first": true,
+        "violations_first": 0,
+        "final_pass": true,
+        "fallback": false,
+        "coverage": 1.0,
+        "latency_ms": 8076,
+        "input_tokens": 2707,
+        "output_tokens": 495,
+        "codes_first": [],
+        "text_changed": 1.0,
+        "repaired": false
+      }
+    ]
+  }
+}

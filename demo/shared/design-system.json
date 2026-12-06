@@ -1,0 +1,100 @@
+{
+  "version": "1.0",
+  "name": "Demo Event DS (가상 디자인 시스템)",
+  "canvas": { "width": 375, "padding": 20 },
+  "font": { "family": "Noto Sans KR", "fallback": "Inter" },
+  "tokens": {
+    "color": {
+      "bg.page": "#FFFFFF",
+      "bg.subtle": "#F5F3EE",
+      "hero.warm": "#F8E7B9",
+      "hero.calm": "#DCEAE4",
+      "hero.bold": "#22283A",
+      "text.primary": "#1E2026",
+      "text.secondary": "#5C616C",
+      "text.inverse": "#FFFFFF",
+      "accent.amber": "#F2B233",
+      "accent.teal": "#0E7C74",
+      "accent.coral": "#C93F27",
+      "border.default": "#E3E0D8"
+    },
+    "type": {
+      "display": { "size": 26, "line": 34, "weight": 700 },
+      "title": { "size": 18, "line": 26, "weight": 700 },
+      "body": { "size": 14, "line": 22, "weight": 400 },
+      "caption": { "size": 12, "line": 18, "weight": 400 },
+      "button": { "size": 16, "line": 24, "weight": 700 }
+    },
+    "space": { "xs": 4, "sm": 8, "md": 12, "lg": 16, "xl": 24, "xxl": 32 },
+    "radius": { "sm": 6, "md": 10, "lg": 16 }
+  },
+  "themes": {
+    "warm": {
+      "hero_bg": "hero.warm",
+      "hero_text": "text.primary",
+      "hero_sub": "text.secondary",
+      "accent": "accent.amber",
+      "on_accent": "text.primary"
+    },
+    "calm": {
+      "hero_bg": "hero.calm",
+      "hero_text": "text.primary",
+      "hero_sub": "text.secondary",
+      "accent": "accent.teal",
+      "on_accent": "text.inverse"
+    },
+    "bold": {
+      "hero_bg": "hero.bold",
+      "hero_text": "text.inverse",
+      "hero_sub": "text.inverse",
+      "accent": "accent.coral",
+      "on_accent": "text.inverse"
+    }
+  },
+  "components": {
+    "EventHero": {
+      "code": "EventHero",
+      "purpose": "페이지 최상단 타이틀 영역. 반드시 첫 섹션, 1개.",
+      "limits": { "eyebrow": 16, "title": 24, "subtitle": 44 }
+    },
+    "SectionHeader": {
+      "code": "SectionHeader",
+      "purpose": "뒤따르는 섹션의 소제목과 한 줄 설명.",
+      "limits": { "title": 20, "description": 60 }
+    },
+    "HowToSteps": {
+      "code": "HowToSteps",
+      "purpose": "참여 방법을 번호 단계로 안내.",
+      "limits": { "steps.title": 18, "steps.description": 40 },
+      "counts": { "steps": [2, 4] }
+    },
+    "BookGrid": {
+      "code": "BookGrid",
+      "purpose": "도서 카드 그리드. book_ids는 확정된 도서 ID만 사용.",
+      "limits": {},
+      "counts": { "book_ids": [1, 6] }
+    },
+    "BenefitCard": {
+      "code": "BenefitCard",
+      "purpose": "확정된 혜택을 강조하는 카드. 확정 혜택이 없으면 쓰지 않는다.",
+      "limits": { "badge": 8, "headline": 22, "description": 60 }
+    },
+    "NoticeList": {
+      "code": "NoticeList",
+      "purpose": "참여 조건·유의사항 목록. 확정된 조건 문구는 그대로 포함.",
+      "limits": { "items": 60 },
+      "counts": { "items": [1, 6] }
+    },
+    "PrimaryCTA": {
+      "code": "PrimaryCTA",
+      "purpose": "주요 행동 버튼. 정확히 1개.",
+      "limits": { "label": 12 }
+    }
+  },
+  "page": { "min_sections": 3, "max_sections": 8 },
+  "actions": {
+    "join_event": "이벤트 참여 API 호출 후 참여 완료 상태로 전환",
+    "subscribe": "구독 결제 플로우로 이동",
+    "open_book_list": "이벤트 도서 목록 화면으로 이동"
+  }
+}

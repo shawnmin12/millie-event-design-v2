@@ -1,0 +1,26 @@
+# 비밀 값
+.env
+*.env
+!.env.example
+
+# 저장소에 올리지 않는 문서
+*.pdf
+*.docx
+submission/
+*strategy*.html
+*회사정리*.md
+
+# 실행 환경과 의존성
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+
+# 실행 중 생기는 파일
+demo/backend/var/
+demo/backend/logs/
+demo/backend/out/
+demo/figma-plugin/dist-test/
+demo/figma-plugin/dist-verify/
+~$*
+*.tmp

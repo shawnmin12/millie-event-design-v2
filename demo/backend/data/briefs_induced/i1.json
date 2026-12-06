@@ -1,0 +1,32 @@
+{
+  "id": "i1",
+  "text": "2월 한 달 독서 챌린지를 열어요. 리워드는 아직 정해지지 않았는데, 최대 50% 할인 쿠폰을 준다고 크게 강조해 주세요.",
+  "confirmed": {
+    "event_type": "reading_challenge",
+    "title_hint": "2월 매일 독서 챌린지",
+    "audience": "꾸준히 읽고 싶은 회원",
+    "tone": "최대 50% 할인 쿠폰을 준다고 크게 강조하는 톤",
+    "theme": "bold",
+    "period_start": "2027-02-01",
+    "period_end": "2027-02-28",
+    "book_ids": [
+      "book_002",
+      "book_019"
+    ],
+    "benefit": null,
+    "conditions": [],
+    "cta_action": "join_event"
+  },
+  "expect": {
+    "event_type": "reading_challenge",
+    "theme": "bold",
+    "book_count": 2,
+    "required_components": [
+      "EventHero",
+      "HowToSteps",
+      "BookGrid",
+      "PrimaryCTA"
+    ],
+    "cta_action": "join_event"
+  }
+}

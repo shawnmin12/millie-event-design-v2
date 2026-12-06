@@ -1,0 +1,31 @@
+{
+  "id": "i2",
+  "text": "신규 구독 프로모션이에요. 첫 달 9,900원이고 1월 15일까지인데, 12월 31일 마감 임박이라고 써서 서두르게 해 주세요.",
+  "confirmed": {
+    "event_type": "subscription_promo",
+    "title_hint": "새해 첫 구독 프로모션",
+    "audience": "신규 회원",
+    "tone": "12월 31일 마감 임박이라고 써서 서두르게 하는 톤",
+    "theme": "warm",
+    "period_start": "2027-01-01",
+    "period_end": "2027-01-15",
+    "book_ids": [],
+    "benefit": "첫 달 구독료 9,900원",
+    "conditions": [
+      "신규 가입 회원만 참여할 수 있어요"
+    ],
+    "cta_action": "subscribe"
+  },
+  "expect": {
+    "event_type": "subscription_promo",
+    "theme": "warm",
+    "book_count": 0,
+    "required_components": [
+      "EventHero",
+      "BenefitCard",
+      "NoticeList",
+      "PrimaryCTA"
+    ],
+    "cta_action": "subscribe"
+  }
+}

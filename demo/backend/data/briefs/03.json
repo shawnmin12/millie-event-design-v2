@@ -1,0 +1,33 @@
+{
+  "id": "03",
+  "text": "밤새 읽게 되는 몰입감 강한 장편 소설을 모아 큐레이션 페이지를 만들고 싶어요. 대상은 장편 소설을 좋아하는 회원이고, 책 4권을 보여주고 도서 목록으로 이동하는 버튼이 필요해요. 강렬하고 대담한 분위기였으면 해요.",
+  "confirmed": {
+    "event_type": "book_curation",
+    "title_hint": "몰입해서 읽는 SF 큐레이션",
+    "audience": "장편 소설을 좋아하는 회원",
+    "tone": "강렬하고 대담한",
+    "theme": "bold",
+    "period_start": null,
+    "period_end": null,
+    "book_ids": [
+      "book_008",
+      "book_016",
+      "book_013",
+      "book_004"
+    ],
+    "benefit": null,
+    "conditions": [],
+    "cta_action": "open_book_list"
+  },
+  "expect": {
+    "event_type": "book_curation",
+    "theme": "bold",
+    "book_count": 4,
+    "required_components": [
+      "EventHero",
+      "BookGrid",
+      "PrimaryCTA"
+    ],
+    "cta_action": "open_book_list"
+  }
+}

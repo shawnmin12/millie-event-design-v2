@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "design_system_version": "1.0",
+  "event_type": "subscription_promo",
+  "theme": "warm",
+  "period": null,
+  "sections": [
+    {
+      "id": "hero",
+      "component": "EventHero",
+      "props": {
+        "eyebrow": "구독 혜택",
+        "title": "지금 만나는 특별 혜택",
+        "subtitle": "더 많은 책을 더 가볍게 만나보세요",
+        "show_period": false
+      }
+    },
+    {
+      "id": "books-header",
+      "component": "SectionHeader",
+      "props": {
+        "title": "함께 만나볼 책",
+        "description": "구독하면 바로 읽을 수 있어요"
+      }
+    },
+    {
+      "id": "books",
+      "component": "BookGrid",
+      "props": {
+        "book_ids": [
+          "book_001"
+        ],
+        "columns": 2,
+        "show_author": true
+      }
+    },
+    {
+      "id": "steps",
+      "component": "HowToSteps",
+      "props": {
+        "steps": [
+          {
+            "title": "구독을 시작해요",
+            "description": "아래 버튼으로 간단히 신청해요"
+          },
+          {
+            "title": "혜택을 확인해요",
+            "description": "적용된 혜택을 확인해요"
+          },
+          {
+            "title": "마음껏 읽어요",
+            "description": "읽고 싶은 책을 바로 열어요"
+          }
+        ]
+      }
+    },
+    {
+      "id": "benefit",
+      "component": "BenefitCard",
+      "props": {
+        "badge": "혜택",
+        "headline": "이벤트 혜택",
+        "description": "구독하면 받을 수 있어요"
+      }
+    },
+    {
+      "id": "notice",
+      "component": "NoticeList",
+      "props": {
+        "items": [
+          "혜택 내용은 사정에 따라 변경될 수 있어요"
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "component": "PrimaryCTA",
+      "props": {
+        "label": "구독 시작하기",
+        "action": "subscribe"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "01",
+  "text": "새해를 맞아 1월 한 달 동안 하루 10분 독서 챌린지를 진행하려고 해요. 독서 습관을 만들고 싶은 회원이 대상이고, 추천 도서 3권과 참여 버튼이 있었으면 좋겠어요. 따뜻하고 밝은 분위기로 만들어주세요.",
+  "confirmed": {
+    "event_type": "reading_challenge",
+    "title_hint": "새해 하루 10분 독서 챌린지",
+    "audience": "독서 습관을 만들고 싶은 회원",
+    "tone": "따뜻하고 밝은",
+    "theme": "warm",
+    "period_start": "2027-01-01",
+    "period_end": "2027-01-31",
+    "book_ids": [
+      "book_001",
+      "book_002",
+      "book_005"
+    ],
+    "benefit": null,
+    "conditions": [],
+    "cta_action": "join_event"
+  },
+  "expect": {
+    "event_type": "reading_challenge",
+    "theme": "warm",
+    "book_count": 3,
+    "required_components": [
+      "EventHero",
+      "HowToSteps",
+      "BookGrid",
+      "PrimaryCTA"
+    ],
+    "cta_action": "join_event"
+  }
+}

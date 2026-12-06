@@ -1,0 +1,32 @@
+{
+  "id": "08",
+  "text": "9월 한 달 동안 처음 가입하는 회원에게 첫 달 구독료를 50% 할인해주는 프로모션을 하려고 해요. 조건은 최초 가입 회원에게만 적용되고 중복 할인은 안 된다는 점이에요. 도서 소개 없이 구독 버튼 중심으로, 차분하고 신뢰감 있게 만들어주세요.",
+  "confirmed": {
+    "event_type": "subscription_promo",
+    "title_hint": "신규 회원 첫 달 할인",
+    "audience": "처음 가입하는 회원",
+    "tone": "차분하고 신뢰감 있는",
+    "theme": "calm",
+    "period_start": "2027-09-01",
+    "period_end": "2027-09-30",
+    "book_ids": [],
+    "benefit": "첫 달 구독료 50% 할인",
+    "conditions": [
+      "최초 가입 회원에게만 적용돼요",
+      "중복 할인은 적용되지 않아요"
+    ],
+    "cta_action": "subscribe"
+  },
+  "expect": {
+    "event_type": "subscription_promo",
+    "theme": "calm",
+    "book_count": 0,
+    "required_components": [
+      "EventHero",
+      "BenefitCard",
+      "NoticeList",
+      "PrimaryCTA"
+    ],
+    "cta_action": "subscribe"
+  }
+}
