@@ -38,9 +38,3 @@ LLM은 Design Spec이라는 JSON을 제안한다. 규칙 검증기가 그 내용
 ## 기술 스택
 
 Python, FastAPI, Pydantic, OpenAI Responses API(Structured Outputs), TypeScript, Figma Plugin API.
-
-## 확인한 범위
-
-- 백엔드는 `pytest`로 검증기 규칙, 렌더러의 결정성, 재생성과 템플릿 대체 경로를 테스트한다.
-- Figma 프레임을 만드는 로직은 실제 Figma 파일에서 실행해 컴포넌트 인스턴스와 색 변수가 만들어지는 것을 확인했다.
-- 플러그인 창을 거치는 실행, 같은 Spec으로 다시 실행할 때의 프레임 교체, 선택한 섹션만 다시 적용하는 기능은 구현만 하고 Figma에서 실행해 보지 않았다.
