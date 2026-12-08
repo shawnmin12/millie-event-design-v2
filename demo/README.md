@@ -1,6 +1,6 @@
 # 이벤트 디자인 생성 데모 실행 방법
 
-더미 데이터와 가상의 디자인 시스템만 쓴다. 외부 서비스 호출은 OpenAI API 하나뿐이고, 키가 없어도 템플릿 Fallback 경로로 전체 화면이 동작한다.
+더미 데이터와 디자인 시스템만 쓴다. 외부 서비스 호출은 OpenAI API 하나뿐이고, 키가 없어도 템플릿 Fallback 경로로 전체 화면이 동작한다.
 
 ## 서버 실행
 
@@ -25,17 +25,6 @@ copy .env.example .env
 ## Figma 플러그인
 
 `figma-plugin\README.md`를 따른다. Figma 데스크톱 앱에서 `figma-plugin\manifest.json`을 불러오고, 서버가 켜진 상태에서 웹 화면의 spec_id를 플러그인에 넣는다.
-
-## 제출 PDF 빌드
-
-서버를 켠 상태에서 저장소 루트에서 실행한다.
-
-```
-demo\backend\.venv\Scripts\python submission\capture.py
-demo\backend\.venv\Scripts\python submission\build.py --applicant "이름"
-```
-
-`capture.py`는 화면 스크린샷 3장을 `submission\assets`에 저장한다. Figma 화면은 직접 캡처해 `submission\assets\figma.png`로 저장한다. `build.py`는 스크린샷, 세 방식의 평가 결과, 지원자 이름 중 하나라도 없으면 실패하고, PDF가 5쪽을 넘어도 실패한다. 빠진 항목이 있는 초안은 `--draft`로 만든다.
 
 ## 폴더
 
